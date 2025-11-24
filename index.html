@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="h">
+    <div class="d">
+        <img src="v.png"  >
+        <a href="#" class="f">NetSim</a>
+
+     </div>
+     </header>
+     <div class="cards-container">
+     <div class="card">
+       <h2> (L) Location</h2>
+       <label>latitude<input type="number" id="latitude" step="any" value="36.75"></label>
+      <label>longitude<input type="number" id="longitude" step="any" value="3.06"></label>
+       </div>
+       <div class="card special">
+        <h2> (M) Movement</h2>
+        <label>movingSpeed<input type="number" id="movingSpeed" step="any" value="0"></label>
+        <label>compassDirection<input type="number" id="compassDirection" step="any" value="0"></label>
+       <label>mobility_walking<input type="number" id="mobility_walking" step="1" value="0"></label>
+        <label>mobility_driving<input type="number" id="mobility_driving" step="1" value="1"></label>
+       <label>trajectory_ACW<input type="number" id="trajectory_ACW" step="1" value="0"></label>
+       <label>trajectory_CW<input type="number" id="trajectory_CW" step="1" value="1"></label>
+      </div>
+       <div class="card third">
+      <h2>(C) Conection </h2>
+      <label>abstractSignalStr<input type="number" id="abstractSignalStr" step="any" value="2"></label>
+      <label>lte_rssi<input type="number" id="lte_rssi" step="any" value="-60"></label>
+      <label>lte_rsrp<input type="number" id="lte_rsrp" step="any" value="-85"></label>
+      label>lte_rsrq<input type="number" id="lte_rsrq" step="any" value="-10"></label>
+      <label>lte_rssnr<input type="number" id="lte_rssnr" step="any" value="20"></label>
+    <label>nr_ssRsrp<input type="number" id="nr_ssRsrp" step="any" value="-90"></label>
+    <label>nr_ssRsrq<input type="number" id="nr_ssRsrq" step="any" value="-12"></label>
+    <label>nr_ssSinr<input type="number" id="nr_ssSinr" step="any" value="10"></label>
+     </div>
+   </div>
+   <div class="actions">
+          <button id="predictBtn">Predict Now</button>
+        </div>
+        <aside id="results">
+        <h3>The Results </h3>
+        <p>Throughput Predicted <span id="throughput">-</span> Mbps</p>
+        <p id="status" class="muted"> Not Predicted Yet</p>
+      </aside>
+      <script src="script.js"></script>
+</body>
+</html>
